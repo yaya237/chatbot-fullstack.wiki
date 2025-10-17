@@ -43,23 +43,6 @@ Prometheus / Grafana
 
 ---
 
-## 5. Diagramme simplifié
-
-```text
-+----------------+       +----------------+       +-----------------+
-|                |       |                |       |                 |
-|   Utilisateur  +------>+   Frontend     +------>+   Backend API   |
-|  (Browser)     |       |   React        |       |  Node.js/Express|
-+----------------+       +----------------+       +-----------------+
-                                                |
-                                                v
-                                       +-----------------+
-                                       | Prometheus /    |
-                                       | Grafana         |
-                                       +-----------------+
-```text
----
-
 
 💡 Astuces
 Namespace Kubernetes : utilisez dev / prod pour séparer les environnements
