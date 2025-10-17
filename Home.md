@@ -9,5 +9,5 @@ Ce Wiki explique :
 Pages principales :
 - [Architecture et conception](Architecture.md)
 - [Installation et exécution locale](Installation.md)
-- [Déploiement sur AWS EKS](Deployment.md)
-- [CI/CD & Monitoring](CICD_Monitoring.md)
+- [Déploiement sur AWS EKS](Déploiement sur AWS EKS.md)
+- [CI/CD & Monitoring](CI/CD & Monitoring.md)
