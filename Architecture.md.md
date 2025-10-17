@@ -45,7 +45,6 @@ Prometheus / Grafana
 
 ## 5. Diagramme simplifié
 
-```text
 +----------------+       +----------------+       +-----------------+
 |                |       |                |       |                 |
 |   Utilisateur  +------>+   Frontend     +------>+   Backend API   |
